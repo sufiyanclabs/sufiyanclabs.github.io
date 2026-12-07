@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammad Khan — Site Reliability / DevOps Engineer</title>
+<meta name="description" content="SRE / DevOps Engineer in Atlanta, GA. 10+ years across GCP, Kubernetes, Terraform, Prometheus/Grafana and CI/CD. Portfolio of working, open-source reliability projects.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">Atlanta, GA · Open to SRE / DevOps roles</p>
+  <h1>Mohammad Khan</h1>
+  <p class="role">Site Reliability / DevOps Engineer</p>
+  <p class="lede">10+ years keeping production systems reliable — GCP infrastructure,
+  Kubernetes, Terraform, CI/CD, and observability, with incident response,
+  SLO ownership, and root-cause analysis at the center of the work.</p>
+  <nav class="links">
+    <a href="https://github.com/sufiyanclabs">GitHub</a>
+    <a href="https://www.linkedin.com/in/mohammadkhan">LinkedIn</a>
+    <a href="mailto:sufiyanclabs@gmail.com">Email</a>
+    <a href="#projects">Projects ↓</a>
+  </nav>
+</header>
+
+<main>
+<section id="projects">
+  <h2>Showcase projects — all live, all runnable</h2>
+  <p class="section-note">Every project below is public on GitHub with green CI.
+  Together they form one system: provision → observe → respond → report status → automate the response.</p>
+
+  <div class="grid">
+    <article class="card">
+      <h3><a href="https://github.com/sufiyanclabs/oncall-buddy">OnCall Buddy</a></h3>
+      <p class="tag">AI agent · Python · Docker</p>
+      <p>A local-first incident agent. Takes alert webhooks from Alertmanager,
+      AWS CloudWatch, Azure Monitor, or GCP, gathers the evidence, builds a
+      plain-English incident brief, and delivers it to Slack or Microsoft
+      Teams. One container, runs anywhere.</p>
+    </article>
+
+    <article class="card">
+      <h3><a href="https://github.com/sufiyanclabs/sre-infra-lab">sre-infra-lab</a></h3>
+      <p class="tag">Terraform · GCP · GKE</p>
+      <p>Modular Terraform for GCP: custom VPC with secondary ranges, a
+      VPC-native GKE cluster with Workload Identity, and least-privilege IAM.
+      Validated in CI on every push.</p>
+    </article>
+
+    <article class="card">
+      <h3><a href="https://github.com/sufiyanclabs/observability-stack">observability-stack</a></h3>
+      <p class="tag">Prometheus · Grafana · Docker</p>
+      <p>One-command monitoring stack: an instrumented sample service, SLO-based
+      alert rules, and a Grafana dashboard provisioned entirely as code.</p>
+      <img src="https://raw.githubusercontent.com/sufiyanclabs/observability-stack/main/docs/dashboard.png" alt="SLO dashboard from the observability-stack project" loading="lazy">
+    </article>
+
+    <article class="card">
+      <h3><a href="https://github.com/sufiyanclabs/incident-automation">incident-automation</a></h3>
+      <p class="tag">Python · zero dependencies</p>
+      <p>The incident-response toolbox: health checks with proper exit codes,
+      page-first alert triage with runbook hints, and a postmortem draft
+      generator. Unit-tested, standard library only.</p>
+    </article>
+
+    <article class="card">
+      <h3><a href="https://github.com/sufiyanclabs/status-app">status-app</a></h3>
+      <p class="tag">Python · Docker</p>
+      <p>A live status page + JSON API that checks real services and rolls them
+      up to operational / degraded / outage. The same checks that watch the
+      projects above.</p>
+    </article>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <ul class="timeline">
+    <li><strong>SRE</strong> — Licent Technologies, Cumming GA · Jul 2025 – present</li>
+    <li><strong>SRE</strong> — The Home Depot · Jun 2020 – Jun 2025</li>
+    <li><strong>DevOps Engineer</strong> — Delta Air Lines · Jun 2019 – Jun 2020</li>
+    <li><strong>DevOps Engineer</strong> — Anthem · Oct 2016 – May 2019</li>
+    <li><strong>Linux System Administrator</strong> — Verizon · Oct 2015 – Sep 2016</li>
+  </ul>
+</section>
+
+<section id="stack">
+  <h2>Core stack</h2>
+  <div class="chips">
+    <span>GCP</span><span>Kubernetes / GKE</span><span>Terraform</span><span>Linux</span>
+    <span>Prometheus</span><span>Grafana</span><span>Alerting & SLOs</span>
+    <span>Jenkins</span><span>Bamboo</span><span>CI/CD</span>
+    <span>Docker</span><span>Python</span><span>Incident response</span><span>Post-mortems</span>
+  </div>
+</section>
+
+<section id="also">
+  <h2>Also running</h2>
+  <p>Self-hosted infrastructure on my own hardware: Docker services behind a
+  Cloudflare Tunnel, Tailscale networking, and local LLM tooling (Ollama,
+  Claude Code) — the same discipline I use at work, applied at home. The
+  media-automation system built on it is being published as a sanitized
+  open-source agent.</p>
+</section>
+</main>
+
+<footer>
+  <p>© 2026 Mohammad Khan · Atlanta, GA ·
+  <a href="https://github.com/sufiyanclabs">github.com/sufiyanclabs</a> ·
+  <a href="mailto:sufiyanclabs@gmail.com">sufiyanclabs@gmail.com</a></p>
+</footer>
+</body>
+</html>

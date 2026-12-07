@@ -1,0 +1,24 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Serve the site and verify the homepage
+        run: |
+          python3 -m http.server 8000 &
+          sleep 1
+          curl -sf http://localhost:8000/ | grep -q "Mohammad Khan" && echo "TITLE OK"
+          curl -sf http://localhost:8000/style.css >/dev/null && echo "CSS OK"
+          python3 - <<'PY'
+          import re, pathlib
+          html = pathlib.Path("index.html").read_text()
+          assert 'href="style.css"' in html
+          for anchor in ("projects", "experience", "stack"):
+              assert f'id="{anchor}"' in html, anchor
+          print("STRUCTURE OK")
+          PY
