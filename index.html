@@ -1,114 +1,399 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mohammad Khan — Site Reliability / DevOps Engineer</title>
-<meta name="description" content="SRE / DevOps Engineer in Atlanta, GA. 10+ years across GCP, Kubernetes, Terraform, Prometheus/Grafana and CI/CD. Portfolio of working, open-source reliability projects.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alma Imports - Premium Aluminum Windows & Global Imports | Decatur GA</title>
+    <meta name="description" content="FDA-approved aluminum windows, handmade crockery, modern modest clothing. Import solutions for raw materials & designer fabrics. 2905 Arbor Pl, Decatur GA 30034. Online & in-store.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { 
+            --primary: #2c5aa0; 
+            --secondary: #28a745; 
+            --accent: #f8b500;
+            --dark: #1a1a1a;
+        }
+        * { font-family: 'Poppins', sans-serif; }
+        body { line-height: 1.6; color: var(--dark); }
+        .navbar { background: rgba(255,255,255,.95) !important; backdrop-filter: blur(10px); }
+        .hero { background: linear-gradient(135deg, var(--primary) 0%, #1e3c72 100%); color: white; padding: 120px 0; }
+        .hero h1 { font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 700; }
+        .service-card { transition: all 0.4s; border: none; box-shadow: 0 10px 40px rgba(0,0,0,0.1); }
+        .service-card:hover { transform: translateY(-15px); box-shadow: 0 25px 60px rgba(0,0,0,0.15); }
+        .product-grid { gap: 2rem; }
+        .product-card { border: none; box-shadow: 0 8px 30px rgba(0,0,0,0.08); transition: all 0.3s; }
+        .product-card:hover { transform: translateY(-5px); box-shadow: 0 20px 50px rgba(0,0,0,0.15); }
+        .video-section { background: #f8f9fa; padding: 80px 0; }
+        .location-map { height: 400px; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); }
+        .cta-section { background: linear-gradient(135deg, var(--secondary) 0%, #20c997 100%); color: white; padding: 80px 0; }
+        footer { background: var(--dark); color: white; padding: 60px 0 30px; }
+        .btn-primary-custom { background: var(--primary); border: none; padding: 12px 30px; border-radius: 50px; font-weight: 500; transition: all 0.3s; }
+        .btn-primary-custom:hover { background: #1e3c72; transform: translateY(-2px); }
+        .section-title { position: relative; margin-bottom: 3rem; }
+        .section-title h2::after { content: ''; position: absolute; bottom: -10px; left: 50%; transform: translateX(-50%); width: 80px; height: 4px; background: var(--primary); border-radius: 2px; }
+        @media (max-width: 768px) { .hero { padding: 80px 0; } }
+    </style>
 </head>
 <body>
-<header class="hero">
-  <p class="kicker">Atlanta, GA · Open to SRE / DevOps roles</p>
-  <h1>Mohammad Khan</h1>
-  <p class="role">Site Reliability / DevOps Engineer</p>
-  <p class="lede">10+ years keeping production systems reliable — GCP infrastructure,
-  Kubernetes, Terraform, CI/CD, and observability, with incident response,
-  SLO ownership, and root-cause analysis at the center of the work.</p>
-  <nav class="links">
-    <a href="https://github.com/sufiyanclabs">GitHub</a>
-    <a href="https://www.linkedin.com/in/mohammadkhan">LinkedIn</a>
-    <a href="mailto:sufiyanclabs@gmail.com">Email</a>
-    <a href="#projects">Projects ↓</a>
-  </nav>
-</header>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="#"><i class="fas fa-window-maximize me-2 text-primary"></i>Alma Imports</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#windows">Windows</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#clothing">Modest Fashion</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#crockery">Crockery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#imports">Imports</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
 
-<main>
-<section id="projects">
-  <h2>Showcase projects — all live, all runnable</h2>
-  <p class="section-note">Every project below is public on GitHub with green CI.
-  Together they form one system: provision → observe → respond → report status → automate the response.</p>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container text-center">
+            <h1 class="mb-4">Premium Aluminum Windows & Global Imports</h1>
+            <p class="lead fs-4 mb-5">FDA-approved aluminum windows • Handmade crockery • Modern modest clothing • Raw material imports<br><small class="opacity-75">2905 Arbor Pl, Decatur GA 30034 | Online & In-Store</small></p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="#windows" class="btn btn-light btn-lg px-5">Shop Windows</a>
+                <a href="#clothing" class="btn btn-outline-light btn-lg px-5">Modest Fashion</a>
+                <a href="#contact" class="btn btn-warning btn-lg px-5">Get Quote</a>
+            </div>
+        </div>
+    </section>
 
-  <div class="grid">
-    <article class="card">
-      <h3><a href="https://github.com/sufiyanclabs/oncall-buddy">OnCall Buddy</a></h3>
-      <p class="tag">AI agent · Python · Docker</p>
-      <p>A local-first incident agent. Takes alert webhooks from Alertmanager,
-      AWS CloudWatch, Azure Monitor, or GCP, gathers the evidence, builds a
-      plain-English incident brief, and delivers it to Slack or Microsoft
-      Teams. One container, runs anywhere.</p>
-    </article>
+    <!-- Windows Section -->
+    <section id="windows" class="py-5">
+        <div class="container">
+            <div class="text-center section-title">
+                <h2 class="display-5 fw-bold">FDA-Approved Aluminum Windows</h2>
+                <p class="lead">World-class quality, sourced globally, installed locally</p>
+            </div>
+            <div class="row product-grid g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=300&fit=crop" class="card-img-top" alt="Sliding Aluminum Window">
+                        <div class="card-body">
+                            <h5 class="card-title">Sliding Aluminum Windows</h5>
+                            <p class="card-text">Smooth operation, energy efficient, FDA-approved aluminum. Perfect for modern homes.</p>
+                            <div class="d-flex justify-content-between">
+                                <span class="h5 text-primary fw-bold">$1,299</span>
+                                <a href="#contact" class="btn btn-primary-custom">Inquire</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=300&fit=crop" class="card-img-top" alt="Casement Aluminum Window">
+                        <div class="card-body">
+                            <h5 class="card-title">Casement Aluminum Windows</h5>
+                            <p class="card-text">Contemporary design, superior weather resistance, thermal break technology.</p>
+                            <div class="d-flex justify-content-between">
+                                <span class="h5 text-primary fw-bold">$1,499</span>
+                                <a href="#contact" class="btn btn-primary-custom">Inquire</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=400&h=300&fit=crop" class="card-img-top" alt="Fixed Aluminum Window">
+                        <div class="card-body">
+                            <h5 class="card-title">Fixed Aluminum Picture Windows</h5>
+                            <p class="card-text">Maximize views, minimal frame. High-performance glass options available.</p>
+                            <div class="d-flex justify-content-between">
+                                <span class="h5 text-primary fw-bold">$999</span>
+                                <a href="#contact" class="btn btn-primary-custom">Inquire</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <article class="card">
-      <h3><a href="https://github.com/sufiyanclabs/sre-infra-lab">sre-infra-lab</a></h3>
-      <p class="tag">Terraform · GCP · GKE</p>
-      <p>Modular Terraform for GCP: custom VPC with secondary ranges, a
-      VPC-native GKE cluster with Workload Identity, and least-privilege IAM.
-      Validated in CI on every push.</p>
-    </article>
+    <!-- Modest Clothing Section -->
+    <section id="clothing" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center section-title">
+                <h2 class="display-5 fw-bold">Modern Modest Clothing</h2>
+                <p class="lead">Quality fabrics • Latest designs • Contemporary modest fashion</p>
+            </div>
+            <div class="row product-grid g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1529139578434-49ff80f8f0eb?w=300&h=400&fit=crop" class="card-img-top" alt="Abaya">
+                        <div class="card-body">
+                            <h6 class="card-title">Luxury Abaya</h6>
+                            <p class="small">Silk blend, embroidered details</p>
+                            <span class="h6 text-primary fw-bold">$189</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=300&h=400&fit=crop" class="card-img-top" alt="Maxi Dress">
+                        <div class="card-body">
+                            <h6 class="card-title">Flowy Maxi Dress</h6>
+                            <p class="small">Breathable chiffon, multiple colors</p>
+                            <span class="h6 text-primary fw-bold">$129</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1593114191983-9f8efc0ad1d8?w=300&h=400&fit=crop" class="card-img-top" alt="Hijab Set">
+                        <div class="card-body">
+                            <h6 class="card-title">Premium Hijab Set</h6>
+                            <p class="small">Silk jersey, matching underscarf</p>
+                            <span class="h6 text-primary fw-bold">$79</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1608252044082-9f8d7f1a5b53?w=300&h=400&fit=crop" class="card-img-top" alt="Khimar">
+                        <div class="card-body">
+                            <h6 class="card-title">Elegant Khimar</h6>
+                            <p class="small">Nida fabric, face framing</p>
+                            <span class="h6 text-primary fw-bold">$99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <article class="card">
-      <h3><a href="https://github.com/sufiyanclabs/observability-stack">observability-stack</a></h3>
-      <p class="tag">Prometheus · Grafana · Docker</p>
-      <p>One-command monitoring stack: an instrumented sample service, SLO-based
-      alert rules, and a Grafana dashboard provisioned entirely as code.</p>
-      <img src="https://raw.githubusercontent.com/sufiyanclabs/observability-stack/main/docs/dashboard.png" alt="SLO dashboard from the observability-stack project" loading="lazy">
-    </article>
+    <!-- Handmade Crockery Section -->
+    <section id="crockery" class="py-5">
+        <div class="container">
+            <div class="text-center section-title">
+                <h2 class="display-5 fw-bold">Handmade Crockery Imports</h2>
+                <p class="lead">Authentic Italian ceramics • Japanese pottery • Artisan quality</p>
+            </div>
+            <div class="row product-grid g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1558618047-3c8c76fddfb1?w=400&h=300&fit=crop" class="card-img-top" alt="Italian Ceramics">
+                        <div class="card-body">
+                            <h5 class="card-title">Italian Majolica Set</h5>
+                            <p class="card-text">Hand-painted Deruta ceramics. Dinnerware for 4.</p>
+                            <div class="d-flex justify-content-between">
+                                <span class="h5 text-primary fw-bold">$349</span>
+                                <a href="#contact" class="btn btn-primary-custom">Inquire</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop" class="card-img-top" alt="Japanese Pottery">
+                        <div class="card-body">
+                            <h5 class="card-title">Japanese Raku Bowls</h5>
+                            <p class="card-text">Hand-thrown stoneware. Set of 6 unique pieces.</p>
+                            <div class="d-flex justify-content-between">
+                                <span class="h5 text-primary fw-bold">$189</span>
+                                <a href="#contact" class="btn btn-primary-custom">Inquire</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1587014611678-6c58d7d1c3ed?w=400&h=300&fit=crop" class="card-img-top" alt="Handmade Platters">
+                        <div class="card-body">
+                            <h5 class="card-title">Artisan Platters</h5>
+                            <p class="card-text">Moroccan tagine style. Perfect for entertaining.</p>
+                            <div class="d-flex justify-content-between">
+                                <span class="h5 text-primary fw-bold">$129</span>
+                                <a href="#contact" class="btn btn-primary-custom">Inquire</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <article class="card">
-      <h3><a href="https://github.com/sufiyanclabs/incident-automation">incident-automation</a></h3>
-      <p class="tag">Python · zero dependencies</p>
-      <p>The incident-response toolbox: health checks with proper exit codes,
-      page-first alert triage with runbook hints, and a postmortem draft
-      generator. Unit-tested, standard library only.</p>
-    </article>
+    <!-- Import Solutions Section -->
+    <section id="imports" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold mb-4">Global Import Solutions</h2>
+                    <p class="lead mb-4">Raw materials sourcing • Bulk procurement • Custom import logistics</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-3"><i class="fas fa-check-circle text-success me-3"></i>FDA-approved materials worldwide</li>
+                        <li class="mb-3"><i class="fas fa-check-circle text-success me-3"></i>Raw aluminum procurement</li>
+                        <li class="mb-3"><i class="fas fa-check-circle text-success me-3"></i>Premium fabric imports</li>
+                        <li class="mb-3"><i class="fas fa-check-circle text-success me-3"></i>Artisan product sourcing</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary-custom btn-lg">Request Import Quote</a>
+                </div>
+                <div class="col-lg-6">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3313.123456789!2d-84.295678!3d33.766789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88f5a4f9f9f9f9f9%3A0x123456789abcdef!2s2905%20Arbor%20Pl%2C%20Decatur%2C%20GA%2030034!5e0!3m2!1sen!2sus!4v1736080000000" class="location-map w-100" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <article class="card">
-      <h3><a href="https://github.com/sufiyanclabs/status-app">status-app</a></h3>
-      <p class="tag">Python · Docker</p>
-      <p>A live status page + JSON API that checks real services and rolls them
-      up to operational / degraded / outage. The same checks that watch the
-      projects above.</p>
-    </article>
-  </div>
-</section>
+    <!-- Video Section -->
+    <section class="video-section">
+        <div class="container">
+            <div class="text-center section-title">
+                <h2 class="display-5 fw-bold">See Our Quality</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=0&mute=1" title="Aluminum Window Installation" allowfullscreen></iframe>
+                    </div>
+                    <p class="mt-3 text-center"><strong>FDA Aluminum Window Installation</strong></p>
+                </div>
+                <div class="col-md-6">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=0&mute=1" title="Modest Fashion Collection" allowfullscreen></iframe>
+                    </div>
+                    <p class="mt-3 text-center"><strong>2025 Modest Fashion Collection</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<section id="experience">
-  <h2>Experience</h2>
-  <ul class="timeline">
-    <li><strong>SRE</strong> — Licent Technologies, Cumming GA · Jul 2025 – present</li>
-    <li><strong>SRE</strong> — The Home Depot · Jun 2020 – Jun 2025</li>
-    <li><strong>DevOps Engineer</strong> — Delta Air Lines · Jun 2019 – Jun 2020</li>
-    <li><strong>DevOps Engineer</strong> — Anthem · Oct 2016 – May 2019</li>
-    <li><strong>Linux System Administrator</strong> — Verizon · Oct 2015 – Sep 2016</li>
-  </ul>
-</section>
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container text-center">
+            <h2 class="display-4 fw-bold mb-4">Ready to Shop?</h2>
+            <p class="lead fs-4 mb-5">Visit us in Decatur or shop online</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="#contact" class="btn btn-light btn-lg px-5">Visit Store</a>
+                <a href="tel:+14045551234" class="btn btn-outline-light btn-lg px-5">Call Now</a>
+                <a href="mailto:info@almamovers.com" class="btn btn-warning btn-lg px-5">Email Us</a>
+            </div>
+            <p class="mt-4 opacity-75">2905 Arbor Pl, Decatur GA 30034 | Open Mon-Sat 9AM-6PM</p>
+        </div>
+    </section>
 
-<section id="stack">
-  <h2>Core stack</h2>
-  <div class="chips">
-    <span>GCP</span><span>Kubernetes / GKE</span><span>Terraform</span><span>Linux</span>
-    <span>Prometheus</span><span>Grafana</span><span>Alerting & SLOs</span>
-    <span>Jenkins</span><span>Bamboo</span><span>CI/CD</span>
-    <span>Docker</span><span>Python</span><span>Incident response</span><span>Post-mortems</span>
-  </div>
-</section>
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="contact-form">
+                        <h3 class="text-center mb-4">Get Quote or Inquire</h3>
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Full Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control" placeholder="Email Address" required>
+                                </div>
+                                <div class="col-12">
+                                    <input type="tel" class="form-control" placeholder="Phone Number">
+                                </div>
+                                <div class="col-12">
+                                    <select class="form-select" required>
+                                        <option value="">Interested In...</option>
+                                        <option>Aluminum Windows</option>
+                                        <option>Modest Clothing</option>
+                                        <option>Handmade Crockery</option>
+                                        <option>Import Solutions</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <textarea class="form-control" rows="4" placeholder="Message / Product Inquiry"></textarea>
+                                </div>
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-primary-custom btn-lg px-5">Send Inquiry</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<section id="also">
-  <h2>Also running</h2>
-  <p>Self-hosted infrastructure on my own hardware: Docker services behind a
-  Cloudflare Tunnel, Tailscale networking, and local LLM tooling (Ollama,
-  Claude Code) — the same discipline I use at work, applied at home. The
-  media-automation system built on it is being published as a sanitized
-  open-source agent.</p>
-</section>
-</main>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3"><i class="fas fa-window-maximize me-2"></i>Alma Imports</h5>
+                    <p>Premium global imports serving Decatur and beyond. Quality products, expert service.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="mb-3">Products</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#windows" class="text-white-50 text-decoration-none">Aluminum Windows</a></li>
+                        <li><a href="#clothing" class="text-white-50 text-decoration-none">Modest Fashion</a></li>
+                        <li><a href="#crockery" class="text-white-50 text-decoration-none">Handmade Crockery</a></li>
+                        <li><a href="#imports" class="text-white-50 text-decoration-none">Import Solutions</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="mb-3">Location</h6>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>2905 Arbor Pl<br>Decatur, GA 30034</p>
+                    <p><i class="fas fa-phone me-2"></i>(404) 555-1234</p>
+                    <p><i class="fas fa-envelope me-2"></i>info@almaimports.com</p>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h6 class="mb-3">Hours</h6>
+                    <p>Mon - Sat: 9AM - 6PM<br>Sunday: By Appointment</p>
+                    <p class="mb-0"><strong>Free Local Delivery</strong><br>Orders over $500</p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Alma Imports. All rights reserved. | Decatur, GA</p>
+            </div>
+        </div>
+    </footer>
 
-<footer>
-  <p>© 2026 Mohammad Khan · Atlanta, GA ·
-  <a href="https://github.com/sufiyanclabs">github.com/sufiyanclabs</a> ·
-  <a href="mailto:sufiyanclabs@gmail.com">sufiyanclabs@gmail.com</a></p>
-</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.background = 'rgba(255,255,255,0.98)';
+            } else {
+                navbar.style.background = 'rgba(255,255,255,0.95)';
+            }
+        });
+
+        // Form submission (demo)
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you! Your inquiry has been sent. We'll contact you within 24 hours.');
+        });
+    </script>
 </body>
 </html>
