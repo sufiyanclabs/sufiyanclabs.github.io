@@ -8,17 +8,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Serve the site and verify the homepage
+      - name: Serve the site and verify homepage, CSS and JS
         run: |
           python3 -m http.server 8000 &
           sleep 1
           curl -sf http://localhost:8000/ | grep -q "Mohammad Khan" && echo "TITLE OK"
           curl -sf http://localhost:8000/style.css >/dev/null && echo "CSS OK"
+          curl -sf http://localhost:8000/script.js >/dev/null && echo "JS OK"
           python3 - <<'PY'
-          import re, pathlib
+          import pathlib
           html = pathlib.Path("index.html").read_text()
-          assert 'href="style.css"' in html
-          for anchor in ("projects", "experience", "stack"):
+          assert 'href="style.css"' in html and 'src="script.js"' in html
+          for anchor in ("projects", "system", "incidents", "experience", "stack"):
               assert f'id="{anchor}"' in html, anchor
           print("STRUCTURE OK")
           PY
