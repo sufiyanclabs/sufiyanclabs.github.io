@@ -20,7 +20,29 @@
     <a href="#projects">Projects</a>
     <a href="#system">The System</a>
     <a href="#incidents">Incidents</a>
-    <a href="#services">Services</a>
+    <div class="has-drop">
+      <button class="drop-btn" id="workBtn" aria-haspopup="true" aria-expanded="false">Work With Me <span class="chev">▾</span></button>
+      <div class="drop-panel" id="workPanel" role="menu">
+        <div class="drop-col">
+          <p class="drop-head">Services — what I can do for you</p>
+          <a href="#svc-websites"><strong>Websites that ship</strong><span>Build, domain, hosting, auto-deploy</span></a>
+          <a href="#svc-deploy"><strong>Deploy &amp; hosting rescue</strong><span>Docker, CI/CD, HTTPS, tunnels</span></a>
+          <a href="#svc-cloud"><strong>Cloud infrastructure</strong><span>Terraform · GCP · Kubernetes</span></a>
+          <a href="#svc-monitoring"><strong>Monitoring &amp; alerting</strong><span>Prometheus · Grafana · status pages</span></a>
+          <a href="#svc-automation"><strong>Automation &amp; agents</strong><span>Python, webhooks, Slack/Teams bots</span></a>
+          <a href="#svc-selfhosted"><strong>Self-hosted &amp; local AI</strong><span>Docker apps, Ollama, pipelines</span></a>
+        </div>
+        <div class="drop-col">
+          <p class="drop-head">Products — tools I built</p>
+          <a href="https://github.com/sufiyanclabs/oncall-buddy"><strong>OnCall Buddy</strong><span>Incident agent for Slack / Teams</span></a>
+          <a href="https://github.com/sufiyanclabs/media-pipeline-agent"><strong>Media Pipeline Agent</strong><span>Run folders + QC gates</span></a>
+          <a href="https://github.com/sufiyanclabs/status-app"><strong>Status App</strong><span>Live status page + JSON API</span></a>
+          <a href="https://github.com/sufiyanclabs/observability-stack"><strong>Observability Stack</strong><span>Prometheus + Grafana in one command</span></a>
+          <a href="#projects"><strong>All projects →</strong><span>The full portfolio</span></a>
+        </div>
+        <a class="drop-cta" href="mailto:sufiyanclabs@gmail.com?subject=Project%20inquiry%20—%20from%20your%20website">Start a project — free scoping call →</a>
+      </div>
+    </div>
     <a href="#experience">Experience</a>
     <a href="#stack">Stack</a>
     <a class="nav-cta" href="mailto:sufiyanclabs@gmail.com">Hire me</a>
@@ -208,7 +230,7 @@ grafana · jenkins · docker · python · linux</b>
   and fast, because I work from proven templates instead of starting from zero.</p>
 
   <div class="grid">
-    <article class="card">
+    <article class="card" id="svc-websites">
       <div class="card-top"><span class="pill ai">Websites</span></div>
       <h3>Websites that ship</h3>
       <p>Business and portfolio websites, built and launched end to end:</p>
@@ -220,7 +242,7 @@ grafana · jenkins · docker · python · linux</b>
       </ul>
     </article>
 
-    <article class="card">
+    <article class="card" id="svc-deploy">
       <div class="card-top"><span class="pill ai">Deploy &amp; Hosting</span></div>
       <h3>Deploy &amp; hosting rescue</h3>
       <p>Have an app or site that needs to go live — or one that's stuck?</p>
@@ -232,7 +254,7 @@ grafana · jenkins · docker · python · linux</b>
       </ul>
     </article>
 
-    <article class="card">
+    <article class="card" id="svc-cloud">
       <div class="card-top"><span class="pill ai">Cloud</span></div>
       <h3>Cloud infrastructure</h3>
       <p>GCP-first, multi-cloud capable:</p>
@@ -244,7 +266,7 @@ grafana · jenkins · docker · python · linux</b>
       </ul>
     </article>
 
-    <article class="card">
+    <article class="card" id="svc-monitoring">
       <div class="card-top"><span class="pill ai">Monitoring</span></div>
       <h3>Monitoring &amp; alerting</h3>
       <p>Know it's down before your customers do:</p>
@@ -256,7 +278,7 @@ grafana · jenkins · docker · python · linux</b>
       </ul>
     </article>
 
-    <article class="card">
+    <article class="card" id="svc-automation">
       <div class="card-top"><span class="pill ai">Automation</span></div>
       <h3>Automation &amp; agents</h3>
       <p>Stop doing by hand what a script should do:</p>
@@ -268,7 +290,7 @@ grafana · jenkins · docker · python · linux</b>
       </ul>
     </article>
 
-    <article class="card">
+    <article class="card" id="svc-selfhosted">
       <div class="card-top"><span class="pill ai">Self-hosted &amp; AI</span></div>
       <h3>Self-hosted &amp; local AI</h3>
       <p>Own your tools instead of renting them:</p>
