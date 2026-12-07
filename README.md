@@ -2,7 +2,7 @@
 
 The personal portfolio site for Mohammad Khan — SRE / DevOps Engineer.
 Plain HTML/CSS, no build step, no framework: it deploys as-is to
-Cloudflare Pages and redeploys on every push.
+GitHub Pages (free) and redeploys on every push.
 
 ![ci](https://github.com/sufiyanclabs/portfolio-website/actions/workflows/ci.yml/badge.svg)
 
@@ -13,9 +13,11 @@ python3 -m http.server 8000
 ```
 
 ## Deploy
-Cloudflare Pages, free tier — full steps in
-[docs/deploy-cloudflare.md](docs/deploy-cloudflare.md), including the
-custom domain (andthishappenedshow.com) and the status subdomain plan.
+GitHub Pages, free — the `pages.yml` workflow deploys on every push to main.
+Live at https://sufiyanclabs.github.io/portfolio-website/ — see
+[docs/deploy-github-pages.md](docs/deploy-github-pages.md).
+The domain andthishappenedshow.com is reserved for business use and is
+intentionally not attached to this site.
 
 ## Content rules
 Everything on the page is verifiable from the linked GitHub repos and
