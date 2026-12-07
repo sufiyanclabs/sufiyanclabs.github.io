@@ -18,7 +18,7 @@ jobs:
           python3 - <<'PY'
           import pathlib
           html = pathlib.Path("index.html").read_text()
-          assert 'href="style.css"' in html and 'src="script.js"' in html
+          assert 'href="style.css?v=9"' in html and 'src="script.js?v=9"' in html
           for anchor in ("projects", "system", "incidents", "services", "experience", "stack"):
               assert f'id="{anchor}"' in html, anchor
           print("STRUCTURE OK")
