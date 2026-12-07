@@ -14,7 +14,7 @@ python3 -m http.server 8000
 
 ## Deploy
 GitHub Pages, free — the `pages.yml` workflow deploys on every push to main.
-Live at https://sufiyanclabs.github.io/portfolio-website/ — see
+Live at https://sufiyanclabs.github.io/ — see
 [docs/deploy-github-pages.md](docs/deploy-github-pages.md).
 The domain andthishappenedshow.com is reserved for business use and is
 intentionally not attached to this site.
