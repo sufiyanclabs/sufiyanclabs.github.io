@@ -57,6 +57,10 @@ h1, h2, h3 { font-family: "Space Grotesk", "Inter", sans-serif; line-height: 1.1
   box-shadow: 0 30px 70px rgba(0,0,0,.55);
   grid-template-columns: 1fr 1fr; overflow: hidden;
 }
+.has-drop::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 15px;
+}
+
 .has-drop.open .drop-panel, .has-drop:hover .drop-panel { display: grid; }
 .drop-col { padding: 18px 18px 10px; }
 .drop-col + .drop-col { border-left: 1px solid var(--border); }
