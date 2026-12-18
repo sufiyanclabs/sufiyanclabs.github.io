@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mohammad Khan — Site Reliability / DevOps Engineer</title>
-<meta name="description" content="SRE / DevOps Engineer in Atlanta, GA. 10+ years across GCP, Kubernetes, Terraform, Prometheus/Grafana and CI/CD. Portfolio of working, open-source reliability projects.">
+<title>Mohammad Khan — AI Reliability Engineer</title>
+<meta name="description" content="AI Reliability Engineer in Atlanta, GA. I make AI agents and automation reliable in production: observability, approval gates, fallbacks, cost controls and audit trails. Senior SRE/DevOps background, 10+ years.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%236366f1'/><stop offset='1' stop-color='%2322d3ee'/></linearGradient></defs><rect width='100' height='100' rx='20' fill='url(%23g)'/><text x='50' y='66' font-size='44' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'>MK</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
 
@@ -25,6 +25,7 @@
       <div class="drop-panel" id="workPanel" role="menu">
         <div class="drop-col">
           <p class="drop-head">Services — what I can do for you</p>
+          <a href="#svc-ai-audit"><strong>AI reliability audit</strong><span>Agents, automation, cost &amp; failure risks</span></a>
           <a href="#svc-websites"><strong>Websites that ship</strong><span>Build, domain, hosting, auto-deploy</span></a>
           <a href="#svc-deploy"><strong>Deploy &amp; hosting rescue</strong><span>Docker, CI/CD, HTTPS, tunnels</span></a>
           <a href="#svc-cloud"><strong>Cloud infrastructure</strong><span>Terraform · GCP · Kubernetes</span></a>
@@ -42,7 +43,7 @@
           <a href="https://github.com/sufiyanclabs/observability-stack"><strong>Observability Stack</strong><span>Prometheus + Grafana in one command</span></a>
           <a href="#projects"><strong>All projects →</strong><span>The full portfolio</span></a>
         </div>
-        <a class="drop-cta" href="mailto:sufiyanclabs@gmail.com?subject=Project%20inquiry%20—%20from%20your%20website">Start a project — free scoping call →</a>
+        <a class="drop-cta" href="mailto:sufiyanclabs@gmail.com?subject=Project%20inquiry%20—%20from%20your%20website">Start a project — written-first scoping →</a>
       </div>
     </div>
     <a href="#experience">Experience</a>
@@ -53,11 +54,11 @@
 
 <header class="hero" id="top">
   <div class="hero-text">
-    <p class="badge"><span class="pulse"></span> Atlanta, GA · Open to SRE / DevOps roles &amp; select freelance projects</p>
-    <h1>Systems that<br><span class="grad">stay up.</span></h1>
-    <p class="lede">I'm <strong>Mohammad Khan</strong>, a Site Reliability / DevOps Engineer with
-    10+ years across GCP, Kubernetes, Terraform and observability — incident response,
-    SLO ownership, and root-cause analysis at the center of the work.</p>
+    <p class="badge"><span class="pulse"></span> Atlanta, GA · AI reliability audits, agent setups &amp; select freelance projects</p>
+    <h1>AI systems that<br><span class="grad">stay reliable.</span></h1>
+    <p class="lede">I'm <strong>Mohammad Khan</strong>, an <strong>AI Reliability Engineer</strong>. I make AI agents
+    and automation reliable in production — observability, approval gates, fallbacks, cost controls
+    and audit trails — backed by 10+ years of SRE/DevOps across GCP, Kubernetes and Terraform.</p>
     <div class="hero-ctas">
       <a class="btn primary" href="#projects">See the projects</a>
       <a class="btn ghost" href="https://github.com/sufiyanclabs">GitHub ↗</a>
@@ -74,15 +75,15 @@
   <div class="terminal" aria-hidden="true">
     <div class="term-bar"><span></span><span></span><span></span><em>khan@production: ~</em></div>
     <pre><code><b class="p">$</b> whoami
-<b class="o">mohammad-khan — sre/devops, atlanta</b>
+<b class="o">mohammad-khan — ai reliability engineer, atlanta</b>
 <b class="p">$</b> expertise --core
-<b class="o">gcp · kubernetes · terraform · prometheus
-grafana · jenkins · docker · python · linux</b>
+<b class="o">ai agents · automation · observability · fallbacks
+gcp · kubernetes · terraform · prometheus · grafana</b>
 <b class="p">$</b> uptime --career
 <b class="o">10+ years · verizon → anthem → delta
 → home depot → licent technologies</b>
 <b class="p">$</b> ./philosophy
-<b class="o">"If it isn't monitored, it isn't production."</b>
+<b class="o">"Never let the agent be the only witness to its own work."</b>
 <b class="p">$</b> <span class="cursor"></span></code></pre>
   </div>
 </header>
@@ -226,12 +227,23 @@ grafana · jenkins · docker · python · linux</b>
 <section id="services" class="reveal">
   <p class="eyebrow">Freelance · Contract · Consulting</p>
   <h2>Work with me</h2>
-  <p class="section-note">Alongside full-time roles, I take on select freelance projects in my
-  domain — the same work you see in the projects above, done for your business. If it needs
-  to be built, hosted, deployed, monitored or automated, I can do it — professionally,
-  and fast, because I work from proven templates instead of starting from zero.</p>
+  <p class="section-note">I take on select freelance projects in AI reliability and production systems — the same
+  work you see in the projects above, done for your business. If your AI agent or automation
+  needs to survive real users, failed tools and a surprise bill, that is exactly where I start.</p>
 
   <div class="grid">
+    <article class="card featured" id="svc-ai-audit">
+      <div class="card-top"><span class="pill ai">AI Reliability</span></div>
+      <h3>AI agent &amp; automation reliability audit</h3>
+      <p>Your AI workflow works in a demo. I check whether it will survive production:</p>
+      <ul class="svc">
+        <li>Silent failures, retry loops and wrong-tool-call risks</li>
+        <li>Observability, alerting and audit trails that tell the truth</li>
+        <li>Approval gates, fallbacks and security boundaries</li>
+        <li>Cost controls — with a written report and prioritized fix plan</li>
+      </ul>
+    </article>
+
     <article class="card" id="svc-websites">
       <div class="card-top"><span class="pill ai">Websites</span></div>
       <h3>Websites that ship</h3>
@@ -333,7 +345,7 @@ grafana · jenkins · docker · python · linux</b>
 
   <h3 class="how-title">How I work</h3>
   <div class="flow">
-    <div class="flow-step"><strong>1 · Scope</strong><span>Free intro call — I learn what you need and say honestly if I'm the right fit</span></div>
+    <div class="flow-step"><strong>1 · Scope</strong><span>Written-first scoping — I learn what you need and say honestly if I'm the right fit</span></div>
     <div class="flow-arrow">→</div>
     <div class="flow-step"><strong>2 · Fixed quote</strong><span>Clear scope, fixed price and timeline before any work starts — no surprises</span></div>
     <div class="flow-arrow">→</div>
@@ -349,6 +361,7 @@ grafana · jenkins · docker · python · linux</b>
   <p class="eyebrow">Career</p>
   <h2>Experience</h2>
   <ol class="timeline">
+    <li><div class="t-dot"></div><div><strong>AI Reliability Engineer</strong> — Independent AI systems &amp; automation<span>Current focus</span></div></li>
     <li><div class="t-dot"></div><div><strong>SRE</strong> — Licent Technologies, Cumming GA<span>Jul 2025 – present</span></div></li>
     <li><div class="t-dot"></div><div><strong>SRE</strong> — The Home Depot<span>Jun 2020 – Jun 2025 · 5 years</span></div></li>
     <li><div class="t-dot"></div><div><strong>DevOps Engineer</strong> — Delta Air Lines<span>Jun 2019 – Jun 2020</span></div></li>
@@ -378,7 +391,7 @@ grafana · jenkins · docker · python · linux</b>
     <div class="tool"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redhat/redhat-original.svg" alt="Red Hat logo"><span>Red Hat</span></div>
     <div class="tool"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" alt="Bash logo"><span>Bash</span></div>
   </div>
-  <p class="section-note">Plus: Bamboo CI/CD · PagerDuty on-call · Slack &amp; Teams alerting · alerting &amp; SLO/SLA ownership · incident response ·
+  <p class="section-note">Plus: AI agents &amp; automation · MCP/RAG-style retrieval · approval gates &amp; audit trails · Bamboo CI/CD · PagerDuty on-call · Slack &amp; Teams alerting · alerting &amp; SLO/SLA ownership · incident response ·
   post-mortems &amp; root-cause analysis · Cloudflare · Tailscale · local LLM tooling (Ollama).</p>
 </section>
 
@@ -392,9 +405,9 @@ grafana · jenkins · docker · python · linux</b>
 </section>
 
 <section class="cta reveal">
-  <h2>Let's keep your systems up.</h2>
-  <p>Open to SRE / DevOps roles — remote (US) or Atlanta hybrid.<br>
-  Have a project instead? I take on select freelance builds: websites, deployments, automation.</p>
+  <h2>Let's make your AI reliable.</h2>
+  <p>Open to AI reliability, automation and SRE roles — remote (US) or Atlanta hybrid.<br>
+  Have a project instead? I take on select freelance work: AI agent audits, automation setups, deployments.</p>
   <div class="hero-ctas">
     <a class="btn primary" href="mailto:sufiyanclabs@gmail.com?subject=Project%20inquiry%20—%20from%20your%20website">Start a project</a>
     <a class="btn ghost" href="mailto:sufiyanclabs@gmail.com">sufiyanclabs@gmail.com</a>
@@ -409,6 +422,6 @@ grafana · jenkins · docker · python · linux</b>
   Built with plain HTML/CSS — no framework, no tracking.</p>
 </footer>
 
-<script src="script.js?v=12"></script>
+<script src="script.js?v=13"></script>
 </body>
 </html>
